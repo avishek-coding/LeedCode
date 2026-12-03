@@ -3,22 +3,17 @@ import java.util.*;
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
-        helper(nums, 0, new ArrayList<>(), result);
-        return result;
-    }
+        int n = nums.length;
 
-    private void helper(int[] nums, int index,
-                        List<Integer> current,
-                        List<List<Integer>> result) {
-
-        if (index == nums.length) {
-            result.add(new ArrayList<>(current));
-            return;
+        for(int i=0; i<(1<<n); i++){
+            List<Integer> list = new ArrayList<>();
+            for(int j = 0; j<n; j++){
+                if((i&(1<<j))!=0){
+                    list.add(nums[j]);
+                }
+            }
+            result.add(list);
         }
-
-        current.add(nums[index]);
-        helper(nums, index + 1, current, result);
-        current.remove(current.size() - 1);
-        helper(nums, index + 1, current, result);
+        return result;
     }
 }
