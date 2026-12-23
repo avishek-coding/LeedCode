@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/avishek-coding/LeedCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/avishek-coding/LeedCode/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/avishek-coding/LeedCode/tree/master/0071-simplify-path) |
+| [0131-palindrome-partitioning](https://github.com/avishek-coding/LeedCode/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/avishek-coding/LeedCode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/avishek-coding/LeedCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/avishek-coding/LeedCode/tree/master/0383-ransom-note) |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/avishek-coding/LeedCode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/avishek-coding/LeedCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/avishek-coding/LeedCode/tree/master/0118-pascals-triangle) |
+| [0131-palindrome-partitioning](https://github.com/avishek-coding/LeedCode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/avishek-coding/LeedCode/tree/master/0152-maximum-product-subarray) |
 | [0907-sum-of-subarray-minimums](https://github.com/avishek-coding/LeedCode/tree/master/0907-sum-of-subarray-minimums) |
 ## Geometry
@@ -539,5 +541,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/avishek-coding/LeedCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/avishek-coding/LeedCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/avishek-coding/LeedCode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/avishek-coding/LeedCode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/avishek-coding/LeedCode/tree/master/0216-combination-sum-iii) |
 <!---LeetCode Topics End-->
