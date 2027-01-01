@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/avishek-coding/LeedCode/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/avishek-coding/LeedCode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/avishek-coding/LeedCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/avishek-coding/LeedCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/avishek-coding/LeedCode/tree/master/0287-find-the-duplicate-number) |
 | [0436-find-right-interval](https://github.com/avishek-coding/LeedCode/tree/master/0436-find-right-interval) |
 | [0493-reverse-pairs](https://github.com/avishek-coding/LeedCode/tree/master/0493-reverse-pairs) |
@@ -550,4 +551,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/avishek-coding/LeedCode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/avishek-coding/LeedCode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/avishek-coding/LeedCode/tree/master/0216-combination-sum-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/avishek-coding/LeedCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
